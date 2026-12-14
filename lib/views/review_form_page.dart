@@ -97,7 +97,7 @@ class _ReviewFormPageState extends State<ReviewFormPage> {
     if (ok && mounted) {
       // Kembali ke halaman utama, lalu buka tab Diary.
       Get.until((route) => route.isFirst);
-      Get.find<NavController>().goTo(1);
+      Get.find<NavController>().goTo(2);
     }
   }
 

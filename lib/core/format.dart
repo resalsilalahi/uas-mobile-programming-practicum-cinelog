@@ -22,3 +22,6 @@ String formatRating(double r) {
   final s = r % 1 == 0 ? r.toStringAsFixed(0) : r.toStringAsFixed(1);
   return s.replaceAll('.', ',');
 }
+
+/// 4,3 (selalu satu desimal, untuk rata-rata)
+String formatAverage(double v) => v.toStringAsFixed(1).replaceAll('.', ',');

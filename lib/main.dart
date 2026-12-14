@@ -2,9 +2,11 @@ import 'package:flutter/material.dart';
 import 'package:flutter_dotenv/flutter_dotenv.dart';
 import 'package:get/get.dart';
 import 'core/app_theme.dart';
-import 'views/main_shell.dart';
+import 'controllers/splash_controller.dart';
+import 'views/splash_page.dart';
 import 'controllers/movie_controller.dart';
 import 'controllers/review_controller.dart';
+import 'controllers/beranda_controller.dart';
 import 'controllers/nav_controller.dart';
 import 'package:flutter/services.dart';
 
@@ -28,8 +30,10 @@ class CineLogApp extends StatelessWidget {
         Get.put(NavController());
         Get.put(MovieController());
         Get.put(ReviewController());
+        Get.put(BerandaController());
+        Get.put(SplashController());
       }),
-      home: const MainShell(),
+      home: const SplashPage(),
     );
   }
 }

@@ -53,6 +53,10 @@ class TmdbService {
   Future<List<Movie>> getTrending({int page = 1}) async =>
       _parseMovies(await _get('/trending/movie/week', {'page': '$page'}));
 
+  Future<List<Movie>> getRecommendations(int movieId, {int page = 1}) async =>
+      _parseMovies(
+          await _get('/movie/$movieId/recommendations', {'page': '$page'}));
+
   Future<List<Movie>> searchMovies(String query, {int page = 1}) async =>
       _parseMovies(await _get('/search/movie', {
         'query': query,

@@ -8,14 +8,14 @@ import 'movie_detail_page.dart';
 import 'widgets/movie_poster.dart';
 import 'widgets/state_views.dart';
 
-class HomePage extends StatefulWidget {
-  const HomePage({super.key});
+class ExplorePage extends StatefulWidget {
+  const ExplorePage({super.key});
 
   @override
-  State<HomePage> createState() => _HomePageState();
+  State<ExplorePage> createState() => _ExplorePageState();
 }
 
-class _HomePageState extends State<HomePage> {
+class _ExplorePageState extends State<ExplorePage> {
   final MovieController c = Get.find<MovieController>();
   final ScrollController _scroll = ScrollController();
 
@@ -61,7 +61,7 @@ class _HomePageState extends State<HomePage> {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        title: const Text('CineLog'),
+        title: const Text('Jelajah'),
         actions: [
           IconButton(
             icon: const Icon(Icons.info_outline, color: AppColors.textMuted),

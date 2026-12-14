@@ -20,3 +20,21 @@ void showAppSnackbar(String title, String message, {bool isError = false}) {
     colorText: isError ? Colors.black : AppColors.textPrimary,
   );
 }
+
+void showAboutCineLog() {
+  Get.dialog(
+    AlertDialog(
+      backgroundColor: AppColors.surface,
+      shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(20)),
+      title: const Text('Tentang CineLog'),
+      content: const Text(
+        'CineLog adalah katalog film dan jurnal tontonan pribadi.\n\n'
+            'This product uses the TMDB API but is not endorsed or certified by TMDB.',
+        style: TextStyle(color: AppColors.textMuted, height: 1.5),
+      ),
+      actions: [
+        TextButton(onPressed: () => Get.back(), child: const Text('Tutup')),
+      ],
+    ),
+  );
+}
