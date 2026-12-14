@@ -94,4 +94,17 @@ lib/
    flutter run
    ```
 
-> File `.env` berisi data rahasia dan tidak ikut di-commit (sudah ada di
+> File `.env` berisi data rahasia dan tidak ikut di-commit (sudah ada di `.gitignore`).
+> File `.env` wajib ada karena terdaftar sebagai aset di `pubspec.yaml`.
+
+## Endpoint yang digunakan
+
+**TMDB (GET)**: `/movie/popular`, `/trending/movie/week`, `/search/movie`, `/movie/{id}`, `/genre/movie/list`, `/discover/movie`, `/movie/{id}/recommendations`
+
+**MockAPI (CRUD)**: `GET /reviews`, `POST /reviews`, `PUT /reviews/{id}`, `DELETE /reviews/{id}`
+
+## Project By
+- Reisyal Pandapotan Silalahi
+- Gmail : resalsilalahi@gmail.com
+
+This product uses the TMDB API but is not endorsed or certified by TMDB.
